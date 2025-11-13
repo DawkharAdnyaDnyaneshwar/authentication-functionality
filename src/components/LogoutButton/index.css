@@ -1,1 +1,8 @@
-/* Write your CSS code here */
+.logout-btn-container {
+  text-align: center;
+}
+
+.logout-btn {
+  font-family: 'Roboto';
+  font-size: 24px;
+}
